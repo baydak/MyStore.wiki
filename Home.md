@@ -6,4 +6,4 @@
 Реализация осуществляется на основе технологии сервлетов, и включает в себя создание следующих классов:
 * класс сервлета [Registrator](https://github.com/baydak/MyStore/wiki/Registrator), обеспечивающий ввод одного параметра;
 * класс [Attribute](https://github.com/baydak/MyStore/wiki/Attribute), обеспечивающий хранение введённых пользователем параметров в виде коллекции объектов типа Parameter;
-* класс Parameter, представляющий собой отдельный параметр.
+* класс [Parameter](https://github.com/baydak/MyStore/wiki/Parameter), представляющий собой отдельный параметр.
